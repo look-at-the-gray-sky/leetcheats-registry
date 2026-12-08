@@ -1,0 +1,10 @@
+# LEET CHEATS licence registry
+# One licence per line. '#' starts a comment. Later lines win over earlier ones.
+#
+#   <licence id> [rev=1] [exp=<unix timestamp>] [hwid=<32 hex>|any]
+#
+# rev=1         -> the key is blocked
+# exp=<unix>    -> subscription end (0 = never)
+# hwid=<hex>    -> moved to this machine; 'hwid=any' removes the binding
+#
+# Regenerate this whole line with lictool reg ..., then upload the file.
