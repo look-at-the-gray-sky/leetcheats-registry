@@ -8,3 +8,4 @@
 # hwid=<hex>    -> moved to this machine; 'hwid=any' removes the binding
 #
 # Regenerate this whole line with lictool reg ..., then upload the file.
+7cbd85d829e498c1 hwid=any
